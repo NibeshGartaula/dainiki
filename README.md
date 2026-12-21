@@ -24,12 +24,17 @@ A very simple, offline daily money diary designed for ordinary people.
 
 ## Screenshots
 
-Screenshots will be added here soon. You can capture them from a mobile phone or browser device preview showing:
-- First launch screen
-- Home screen
-- Add entry screen
-- History (Month and Year views)
-- Settings screen
+<p align="center">
+  <img src="screenshots/welcome.jpeg" alt="Welcome and first launch screen" width="180">
+  <img src="screenshots/home.jpeg" alt="Home screen showing total savings and Nepali BS date" width="180">
+  <img src="screenshots/add-entry.jpeg" alt="Add entry screen with amount, voice note, and date" width="180">
+  <img src="screenshots/history.jpeg" alt="History screen with monthly summary, chart, and starting balance" width="180">
+  <img src="screenshots/settings.jpeg" alt="Settings screen with language, AD/BS date, text size, and currency" width="180">
+</p>
+
+| Welcome | Home | Add Entry | History | Settings |
+| :---: | :---: | :---: | :---: | :---: |
+| First launch language & starting balance | Balance, `+ Income` / `- Expense`, BS date | Amount, optional voice note & date | Month/Year summary, SVG chart & starting balance | Language, AD/BS date, text size & currency |
 
 ## Install on a Phone
 
@@ -64,7 +69,7 @@ npx serve .
 
 ## Deploy on GitHub Pages (Free)
 
-1. Create a new public repository on GitHub named `dainiki`.
+1. Create a new public repository on GitHub named `dainiki` (live repo: [NibeshGartaula/dainiki](https://github.com/NibeshGartaula/dainiki)).
 2. Push all files from this folder to the `main` branch.
 3. Open your repository **Settings** > **Pages**.
 4. Under **Build and deployment**, set **Source** to **GitHub Actions**.
@@ -84,7 +89,7 @@ Contributions are warmly welcomed! Please read [CONTRIBUTING.md](CONTRIBUTING.md
 
 - **Author:** Nibesh Gartaula
 - **Website:** [nibeshgartaula.com.np](https://nibeshgartaula.com.np)
-- **Repository:** `dainiki`
+- **Repository:** [github.com/NibeshGartaula/dainiki](https://github.com/NibeshGartaula/dainiki)
 - **Email:** gartaulanibesh50@gmail.com
 
 ## License
